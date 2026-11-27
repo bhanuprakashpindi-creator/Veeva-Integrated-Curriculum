@@ -1,0 +1,83 @@
+"C:\Program Files\Eclipse Adoptium\jdk-21.0.11.10-hotspot\bin\java.exe" "-javaagent:C:\Program Files\JetBrains\IntelliJ IDEA Community Edition 2025.1.4.1\lib\idea_rt.jar=56976" -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath D:\Veeva-Integrated-Cuirculum\Veeva-Integrated-Curriculum\EXAM-1\target\classes;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-java\4.53.0\selenium-java-4.53.0.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-api\4.53.0\selenium-api-4.53.0.jar;C:\Users\bhanu\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.53.0\selenium-chrome-driver-4.53.0.jar;C:\Users\bhanu\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.53.0\selenium-chromium-driver-4.53.0.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-json\4.53.0\selenium-json-4.53.0.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.53.0\selenium-manager-4.53.0.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-devtools-latest\4.53.0\selenium-devtools-latest-4.53.0.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v155\4.53.0\selenium-devtools-v155-4.53.0.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v156\4.53.0\selenium-devtools-v156-4.53.0.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v157\4.53.0\selenium-devtools-v157-4.53.0.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.53.0\selenium-edge-driver-4.53.0.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.53.0\selenium-firefox-driver-4.53.0.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.53.0\selenium-ie-driver-4.53.0.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.53.0\selenium-remote-driver-4.53.0.jar;C:\Users\bhanu\.m2\repository\com\google\guava\guava\33.8.0-jre\guava-33.8.0-jre.jar;C:\Users\bhanu\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\bhanu\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\bhanu\.m2\repository\com\google\errorprone\error_prone_annotations\2.52.0\error_prone_annotations-2.52.0.jar;C:\Users\bhanu\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\bhanu\.m2\repository\io\opentelemetry\opentelemetry-api\1.68.0\opentelemetry-api-1.68.0.jar;C:\Users\bhanu\.m2\repository\io\opentelemetry\opentelemetry-context\1.68.0\opentelemetry-context-1.68.0.jar;C:\Users\bhanu\.m2\repository\io\opentelemetry\opentelemetry-common\1.68.0\opentelemetry-common-1.68.0.jar;C:\Users\bhanu\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.68.0\opentelemetry-exporter-logging-1.68.0.jar;C:\Users\bhanu\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.68.0\opentelemetry-sdk-common-1.68.0.jar;C:\Users\bhanu\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.68.0\opentelemetry-sdk-extension-autoconfigure-spi-1.68.0.jar;C:\Users\bhanu\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.68.0\opentelemetry-sdk-extension-autoconfigure-1.68.0.jar;C:\Users\bhanu\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.68.0\opentelemetry-sdk-trace-1.68.0.jar;C:\Users\bhanu\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.68.0\opentelemetry-sdk-1.68.0.jar;C:\Users\bhanu\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.68.0\opentelemetry-sdk-metrics-1.68.0.jar;C:\Users\bhanu\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.68.0\opentelemetry-sdk-logs-1.68.0.jar;C:\Users\bhanu\.m2\repository\net\bytebuddy\byte-buddy\1.18.17\byte-buddy-1.18.17.jar;C:\Users\bhanu\.m2\repository\org\jetbrains\annotations\26.1.0\annotations-26.1.0.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-http\4.53.0\selenium-http-4.53.0.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-os\4.53.0\selenium-os-4.53.0.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.53.0\selenium-safari-driver-4.53.0.jar;C:\Users\bhanu\.m2\repository\org\seleniumhq\selenium\selenium-support\4.53.0\selenium-support-4.53.0.jar com.ecommerce.Part_1.PayRoll_Managment_System.PayrollManager
+1.Add Full Time Employee
+2.Add Contract Employee
+3.Get Department Wise Total Salary
+4.Get Top Earners Based On Threshold
+5.EXIT
+Enter The Option:
+1
+Enter The Employee ID:
+101
+Enter The Employee Name:
+Alice
+Enter The Employee Department:
+IT
+Enter The Employee's Base Salary:
+60000
+Enter The Employee's Bonus:
+10000
+FullTime Employee Added SuccessFully!!!
+1.Add Full Time Employee
+2.Add Contract Employee
+3.Get Department Wise Total Salary
+4.Get Top Earners Based On Threshold
+5.EXIT
+Enter The Option:
+2
+Enter The Contract Employee ID:
+102
+Enter The Contract Employee Name:
+Bob
+Enter The Contract Employee Department:
+IT
+Enter The Contract Employee's hourlyRate:
+500
+Enter The Contract Employee's hoursWorked:
+100
+Contract Employee Added SuccessFully!!!
+1.Add Full Time Employee
+2.Add Contract Employee
+3.Get Department Wise Total Salary
+4.Get Top Earners Based On Threshold
+5.EXIT
+Enter The Option:
+1
+Enter The Employee ID:
+103
+Enter The Employee Name:
+Charlie
+Enter The Employee Department:
+HR
+Enter The Employee's Base Salary:
+55000
+Enter The Employee's Bonus:
+5000
+FullTime Employee Added SuccessFully!!!
+1.Add Full Time Employee
+2.Add Contract Employee
+3.Get Department Wise Total Salary
+4.Get Top Earners Based On Threshold
+5.EXIT
+Enter The Option:
+4
+Enter The Threshold:
+55000
+Top Earners ( > 55000.0): [Alice, Charlie]
+1.Add Full Time Employee
+2.Add Contract Employee
+3.Get Department Wise Total Salary
+4.Get Top Earners Based On Threshold
+5.EXIT
+Enter The Option:
+3
+Department-wise Total Salary: {HR=60000.0, IT=120000.0}
+1.Add Full Time Employee
+2.Add Contract Employee
+3.Get Department Wise Total Salary
+4.Get Top Earners Based On Threshold
+5.EXIT
+Enter The Option:
+5
+Thank You, Logging Out....
+
+Process finished with exit code 0
